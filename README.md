@@ -1,4 +1,4 @@
-# 🐍 Bilişim Teknolojilerinin Temelleri (BTT) – BTT Projeleri Deposu
+# 🐍 Bilişim Teknolojilerinin Temelleri (BTT) – BTT Kitap Etkinlik/Uygulama Deposu
 
 Bu depo, **Bilişim Teknolojilerinin Temelleri (BTT)** dersi kitabı kapsamında öğrencilerimizin geliştirdiği uygulamaları ve etkinlikleri tek bir merkezde toplamak ve takip etmek amacıyla oluşturulmuştur.
 
